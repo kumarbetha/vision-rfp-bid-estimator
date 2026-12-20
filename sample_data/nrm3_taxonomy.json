@@ -1,0 +1,6 @@
+[
+  {"code": "NRM3-HVAC-01", "name": "Rooftop Air Handling Unit", "unit": "each", "unit_cost_usd": 1450.0},
+  {"code": "NRM3-ELEC-04", "name": "LED High-Bay Luminaire", "unit": "each", "unit_cost_usd": 180.0},
+  {"code": "NRM3-FIRE-02", "name": "Addressable Smoke Detector", "unit": "each", "unit_cost_usd": 95.0},
+  {"code": "NRM3-PLMB-03", "name": "Booster Pump Assembly", "unit": "each", "unit_cost_usd": 2100.0}
+]

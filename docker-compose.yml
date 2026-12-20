@@ -1,0 +1,10 @@
+services:
+  bid-estimator:
+    build: .
+    ports:
+      - "8002:8002"
+    env_file:
+      - .env.example
+    environment:
+      - LLM_PROVIDER=mock
+    restart: unless-stopped

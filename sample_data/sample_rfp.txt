@@ -1,0 +1,7 @@
+Facility Modernization RFP (Synthetic)
+- DELIVERABLE: Replace rooftop HVAC units across Wing A and Wing B
+- DELIVERABLE: Install addressable smoke detectors in mechanical rooms
+DEADLINE: 2027-02-15
+QTY: NRM3-HVAC-01 = 4
+QTY: NRM3-FIRE-02 = 18
+All maintenance work must occur outside weekday business hours (08:00-18:00).
