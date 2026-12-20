@@ -10,6 +10,7 @@ Estimating facility modernization bids from site photos and lengthy RFPs is slow
 
 ## Live Demo & Screenshots
 
+- **One-Click Cloud Deploy (FastAPI + Docker):** [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kumarbetha/vision-rfp-bid-estimator) (uses `render.yaml` with `LLM_PROVIDER=mock`, health check `/health`, and Swagger UI at `/docs`).
 - **Interactive API Docs:** `http://localhost:8002/docs`
 
 ```mermaid
